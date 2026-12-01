@@ -101,9 +101,9 @@
   },
   "dependencies": {
     "@fontsource/inter": "^5.3.0",
-    "@google/genai": "^3.0.0",
+    "@google/genai": "^3.6.1",
     "cors": "^2.8.6",
-    "dompurify": "^3.4.17",
+    "dompurify": "^3.5.0",
     "express": "^5.2.1",
     "fflate": "^0.8.3",
     "html2canvas": "^1.4.1",
